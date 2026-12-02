@@ -1,9 +1,6 @@
-# oops
+# oopshell
 
-`oops` is a little .NET library for building your own Wayland desktop
-shell in plain C#. Builds on NativeAOT.
-
-I wanted something like Quickshell but in C#, without a QML layer in the middle, so here we are.
+`oopshell` is a .NET library for building your own Wayland desktop shell in plain C# that builds on NativeAOT, inspired by QuickShell.
 
 ```csharp
 using oopshell;
@@ -61,6 +58,6 @@ slopped up demos used to prove it works;
 `oopshell`, `oopshell.Protocol`, `oopshell.Native`, `oopshell.Egl`, `oopshell.Vulkan`, `oopshell.Skia`, and
 `oopshell.Services.{DBus,Desktop,Launcher,Notifications,Tray,Power,Audio,Media,Pam,Polkit,Network,Bluetooth,Greetd}`.
 
-## Agent Use Disclosure
+## agent use disclosure
 This project was built entirely through the use of AI agents. It's vibe coded slop. Don't let it offend you.
 No guarantees are made in regards to code quality, efficiency, or safety. Things might break. You've been warned.
